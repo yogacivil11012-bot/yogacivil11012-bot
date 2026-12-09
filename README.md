@@ -40,9 +40,54 @@ I moved my GitHub work to a new account. The **Construction Material Cost & Proj
 | **Author** | Yogaraj T, civil design engineer moving into data engineering |
 | **Status** | ✅ Live on the new account |
 
-## 🤝 Recruiters & visitors
+## 🗂️ More projects on my new profile
 
-Thank you for reviewing my application. If you reached this page from my resume, **please use the new link**. If it does not open, contact me using the email or phone number on my resume.
+Besides the main project above, these repositories are also on **[github.com/Yoga-DataEngineer-2696](https://github.com/Yoga-DataEngineer-2696)**:
+
+| # | 📁 Project | 📝 What it does | 🛠️ Tech |
+|---|---|---|---|
+| 1 | [**Construction Material Cost & Project Performance Analytics Pipeline**](https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline) ⭐ | Main project: material cost and project performance analytics pipeline | Data pipeline |
+| 2 | [**construction-material-price-tracker**](https://github.com/Yoga-DataEngineer-2696/construction-material-price-tracker) | Collects, validates, transforms and stores construction material price data | Python · MySQL · Linux · ETL |
+| 3 | [**construction-price-tracker**](https://github.com/Yoga-DataEngineer-2696/construction-price-tracker) | Daily supplier price files (cement, steel, sand, bricks) cleaned, validated and loaded into MySQL with SQL analysis | Python · MySQL · SQL |
+| 4 | [**gdp-etl-project**](https://github.com/Yoga-DataEngineer-2696/gdp-etl-project) | Scrapes country GDP data, transforms it and loads to CSV and SQLite, with retries, logging and tests | Python · SQLite · pytest |
+| 5 | [**jupyter-mysql-troubleshooting**](https://github.com/Yoga-DataEngineer-2696/jupyter-mysql-troubleshooting) | Step-by-step guide to Jupyter and MySQL setup, connectivity and common errors | Jupyter · MySQL |
+| 6 | [**mysql-service-crash-troubleshooting**](https://github.com/Yoga-DataEngineer-2696/mysql-service-crash-troubleshooting) | Root-cause write-up of a MySQL Windows service crash and how it was fixed | MySQL · PowerShell |
+| 7 | [**portfolioyj**](https://github.com/Yoga-DataEngineer-2696/portfolioyj) | My portfolio website ([open live site](https://yogarajdataengineer-dot.github.io/portfolioyj)) | HTML |
+
+<div align="center">
+
+<a href="https://github.com/Yoga-DataEngineer-2696?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-Yoga--DataEngineer--2696-0a2342?style=for-the-badge&logo=github&logoColor=ffc400&labelColor=ffc400" alt="View all repositories"></a>
+
+![Python](https://img.shields.io/badge/Python-0a2342?style=flat-square&logo=python&logoColor=ffc400)
+![SQL](https://img.shields.io/badge/SQL-0a2342?style=flat-square&logo=mysql&logoColor=ffc400)
+![MySQL](https://img.shields.io/badge/MySQL-0a2342?style=flat-square&logo=mysql&logoColor=ffc400)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a2342?style=flat-square&logo=postgresql&logoColor=ffc400)
+![Linux](https://img.shields.io/badge/Linux-0a2342?style=flat-square&logo=linux&logoColor=ffc400)
+![Git](https://img.shields.io/badge/Git-0a2342?style=flat-square&logo=git&logoColor=ffc400)
+
+</div>
+
+## 📞 Contact me
+
+Thank you for reviewing my application. If you reached this page from my resume, **please use the new link above**. If anything does not open, contact me directly:
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/yogistark333/"><img src="https://img.shields.io/badge/LinkedIn-yogistark333-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:yogacivil1012@gmail.com"><img src="https://img.shields.io/badge/Email-yogacivil1012%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://yogarajdataengineer-dot.github.io/portfolioyj"><img src="https://img.shields.io/badge/Portfolio-yogarajdataengineer--dot.github.io%2Fportfolioyj-ffc400?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio"></a>
+<a href="https://github.com/Yoga-DataEngineer-2696"><img src="https://img.shields.io/badge/GitHub-Yoga--DataEngineer--2696-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+
+</div>
+
+| 📬 | Link |
+|---|---|
+| **LinkedIn** | [linkedin.com/in/yogistark333](https://www.linkedin.com/in/yogistark333/) |
+| **Email** | [yogacivil1012@gmail.com](mailto:yogacivil1012@gmail.com) |
+| **Portfolio** | [yogarajdataengineer-dot.github.io/portfolioyj](https://yogarajdataengineer-dot.github.io/portfolioyj) |
+| **New GitHub** | [github.com/Yoga-DataEngineer-2696](https://github.com/Yoga-DataEngineer-2696) |
+
+---
 
 <div align="center">
 
