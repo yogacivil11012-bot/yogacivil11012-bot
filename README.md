@@ -1,16 +1,22 @@
 <div align="center">
 
-<a href="https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline"><img src="assets/site-banner.svg" alt="Project relocated" width="100%"></a>
+<a href="https://github.com/Yoga-DataEngineer-2696/retail-dwh-airflow"><img src="assets/site-banner.svg" alt="Project relocated" width="100%"></a>
 
-<a href="https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline"><img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=24&pause=1000&color=FFC400&center=true&vCenter=true&width=950&lines=%E2%9A%A0+This+page+is+CLOSED+for+updates;%F0%9F%9A%A7+The+project+moved+to+a+new+site;%F0%9F%91%87+Tap+the+yellow+button+to+enter;%F0%9F%93%8A+Material+cost+%2B+performance+analytics+pipeline" alt="typing"></a>
+<a href="https://github.com/Yoga-DataEngineer-2696/retail-dwh-airflow"><img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=24&pause=1000&color=FFC400&center=true&vCenter=true&width=950&lines=%E2%9A%A0+This+page+is+CLOSED+for+updates;%F0%9F%9A%A7+The+project+moved+to+a+new+site;%F0%9F%91%87+Tap+the+yellow+button+to+enter;%F0%9F%93%8A+Material+cost+%2B+performance+analytics+pipeline" alt="typing"></a>
 
-<a href="https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline"><img src="assets/loading-bar.svg" alt="Moving to new site" width="75%"></a>
+<a href="https://github.com/Yoga-DataEngineer-2696/retail-dwh-airflow"><img src="assets/loading-bar.svg" alt="Moving to new site" width="75%"></a>
 
-<a href="https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline"><img src="assets/go-button.svg" alt="Click here - open the new project" width="100%"></a>
+<a href="https://github.com/Yoga-DataEngineer-2696/retail-dwh-airflow"><img src="assets/project1-banner.svg" alt="Project 1 - retail-dwh-airflow - click here" width="100%"></a>
+
+<a href="https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline"><img src="assets/project2-banner.svg" alt="Project 2 - Construction Material Cost and Project Performance Analytics Pipeline - click here" width="100%"></a>
 
 <br>
 
-# 🔗 [**OPEN THE NEW PROJECT PAGE**](https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline)
+# 🔗 [**PROJECT #1 → retail-dwh-airflow**](https://github.com/Yoga-DataEngineer-2696/retail-dwh-airflow)
+
+### **https://github.com/Yoga-DataEngineer-2696/retail-dwh-airflow**
+
+# 🔗 [**PROJECT #2 → Construction Analytics Pipeline**](https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline)
 
 ### **https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline**
 
@@ -96,6 +102,7 @@ Thank you for reviewing my application. If you reached this page from my resume,
 
 ### 👷 Thank you for visiting. See you at the new site! 👷
 
-<a href="https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline"><img src="https://img.shields.io/badge/ENTER%20NEW%20SITE-Construction%20Analytics%20Pipeline-ffc400?style=for-the-badge&logo=github&logoColor=black" alt="Enter new site"></a>
+<a href="https://github.com/Yoga-DataEngineer-2696/retail-dwh-airflow"><img src="https://img.shields.io/badge/PROJECT%20%231-retail--dwh--airflow-ffc400?style=for-the-badge&logo=github&logoColor=black" alt="Project 1"></a>
+<a href="https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline"><img src="https://img.shields.io/badge/PROJECT%20%232-Construction%20Analytics%20Pipeline-ff9f00?style=for-the-badge&logo=github&logoColor=black" alt="Project 2"></a>
 
 </div>
