@@ -23,13 +23,15 @@
 ```mermaid
 flowchart LR
     A["🚧 OLD SITE<br/>github.com/yogacivil11012-bot"] ==>|"relocated"| B["✅ NEW SITE<br/>github.com/Yoga-DataEngineer-2696"]
+    B ==> R["🛒 retail-dwh-airflow<br/>(Top project)"]
     B ==> C["📊 Construction Material Cost &<br/>Project Performance Analytics Pipeline"]
     style A fill:#3b2f00,stroke:#ffc400,color:#fff
     style B fill:#0b3d1f,stroke:#38ef7d,color:#fff
     style C fill:#0a2342,stroke:#2f6fb5,color:#fff
+    style R fill:#0a2342,stroke:#ffc400,color:#fff
 ```
 
-I moved my GitHub work to a new account. The **Construction Material Cost & Project Performance Analytics Pipeline** project, along with the latest code and documentation, now lives there. This old page is only a signboard that points you to the new site.
+I moved my GitHub work to a new account. My top project, **[retail-dwh-airflow](https://github.com/Yoga-DataEngineer-2696/retail-dwh-airflow)**, and the **Construction Material Cost & Project Performance Analytics Pipeline** project, along with the latest code and documentation, now live there. This old page is only a signboard that points you to the new site.
 
 ## 🧱 About the project
 
@@ -42,17 +44,18 @@ I moved my GitHub work to a new account. The **Construction Material Cost & Proj
 
 ## 🗂️ More projects on my new profile
 
-Besides the main project above, these repositories are also on **[github.com/Yoga-DataEngineer-2696](https://github.com/Yoga-DataEngineer-2696)**:
+My projects in order of importance, all on **[github.com/Yoga-DataEngineer-2696](https://github.com/Yoga-DataEngineer-2696)**:
 
 | # | 📁 Project | 📝 What it does | 🛠️ Tech |
 |---|---|---|---|
-| 1 | [**Construction Material Cost & Project Performance Analytics Pipeline**](https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline) ⭐ | Main project: material cost and project performance analytics pipeline | Data pipeline |
-| 2 | [**construction-material-price-tracker**](https://github.com/Yoga-DataEngineer-2696/construction-material-price-tracker) | Collects, validates, transforms and stores construction material price data | Python · MySQL · Linux · ETL |
-| 3 | [**construction-price-tracker**](https://github.com/Yoga-DataEngineer-2696/construction-price-tracker) | Daily supplier price files (cement, steel, sand, bricks) cleaned, validated and loaded into MySQL with SQL analysis | Python · MySQL · SQL |
-| 4 | [**gdp-etl-project**](https://github.com/Yoga-DataEngineer-2696/gdp-etl-project) | Scrapes country GDP data, transforms it and loads to CSV and SQLite, with retries, logging and tests | Python · SQLite · pytest |
-| 5 | [**jupyter-mysql-troubleshooting**](https://github.com/Yoga-DataEngineer-2696/jupyter-mysql-troubleshooting) | Step-by-step guide to Jupyter and MySQL setup, connectivity and common errors | Jupyter · MySQL |
-| 6 | [**mysql-service-crash-troubleshooting**](https://github.com/Yoga-DataEngineer-2696/mysql-service-crash-troubleshooting) | Root-cause write-up of a MySQL Windows service crash and how it was fixed | MySQL · PowerShell |
-| 7 | [**portfolioyj**](https://github.com/Yoga-DataEngineer-2696/portfolioyj) | My portfolio website ([open live site](https://yogarajdataengineer-dot.github.io/portfolioyj)) | HTML |
+| 1 | [**retail-dwh-airflow**](https://github.com/Yoga-DataEngineer-2696/retail-dwh-airflow) ⭐⭐ | Top project: retail data warehouse pipeline orchestrated with Apache Airflow | Airflow · Data Warehouse · SQL |
+| 2 | [**Construction Material Cost & Project Performance Analytics Pipeline**](https://github.com/Yoga-DataEngineer-2696/Construction-Material-Cost-Project-Performance-Analytics-Pipeline) ⭐ | Material cost and project performance analytics pipeline | Data pipeline |
+| 3 | [**construction-material-price-tracker**](https://github.com/Yoga-DataEngineer-2696/construction-material-price-tracker) | Collects, validates, transforms and stores construction material price data | Python · MySQL · Linux · ETL |
+| 4 | [**construction-price-tracker**](https://github.com/Yoga-DataEngineer-2696/construction-price-tracker) | Daily supplier price files (cement, steel, sand, bricks) cleaned, validated and loaded into MySQL with SQL analysis | Python · MySQL · SQL |
+| 5 | [**gdp-etl-project**](https://github.com/Yoga-DataEngineer-2696/gdp-etl-project) | Scrapes country GDP data, transforms it and loads to CSV and SQLite, with retries, logging and tests | Python · SQLite · pytest |
+| 6 | [**jupyter-mysql-troubleshooting**](https://github.com/Yoga-DataEngineer-2696/jupyter-mysql-troubleshooting) | Step-by-step guide to Jupyter and MySQL setup, connectivity and common errors | Jupyter · MySQL |
+| 7 | [**mysql-service-crash-troubleshooting**](https://github.com/Yoga-DataEngineer-2696/mysql-service-crash-troubleshooting) | Root-cause write-up of a MySQL Windows service crash and how it was fixed | MySQL · PowerShell |
+| 8 | [**portfolioyj**](https://github.com/Yoga-DataEngineer-2696/portfolioyj) | My portfolio website ([open live site](https://yogarajdataengineer-dot.github.io/portfolioyj)) | HTML |
 
 <div align="center">
 
